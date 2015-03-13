@@ -1,8 +1,5 @@
-Welcome to the WRF (dvalters) wiki!
+This is a public repository of the modified version of WRF I used during my phd project. The changes are listed here in case anyone wishes quickly to see how the code was modified. The full source code is also freely downloadable from the github repository.
 
-This is a public repository of the modified version of WRF I used during my phd project.
-
-## Modifications:
 **November 2014**
 * 2D Idealised hill test case. Reads in a custom hill profile from text file. Changes in dyn_em/hill_2d.F.
 ```fortran
